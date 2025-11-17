@@ -1,17 +1,7 @@
 [
-  {
-    "name": "Jannat Empire",
-    "code": "+5",
-    "flag": "https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/we-cat-w6n1e7/assets/08343s38o2iu/1.jannat_empire.png"
-  },
-  {
-    "name": "Moon Empire",
-    "code": "+23",
-    "flag": "https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/we-cat-w6n1e7/assets/yxonsctrauil/2.moon_empire.png"
-  },
-  {
-    "name": "Takli Empire",
-    "code": "+100",
-    "flag": "https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/we-cat-w6n1e7/assets/96a66gcpoxz9/3.takli_empire.png"
-  }
+  { "name": "Jannat Empire", "code": "+11", "flag": "" },
+  { "name": "Moon Empire", "code": "+12", "flag": "" },
+  { "name": "Takli Empire", "code": "+13", "flag": "" },
+  { "name": "South Korea", "code": "+14", "flag": "" },
+  { "name": "China", "code": "+15", "flag": "" }
 ]
